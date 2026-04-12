@@ -1,0 +1,7 @@
+# Dépendances volontairement vulnérables / obsolètes pour déclencher Dependabot
+Flask==1.0.0
+Jinja2==2.10.0
+Werkzeug==0.14.1
+requests==2.18.0
+PyYAML==3.13
+cryptography==2.1.4
